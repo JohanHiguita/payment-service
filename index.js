@@ -1,1 +1,1 @@
-console.log('payment service started');
+const charge = require('./charge'); console.log(charge());
